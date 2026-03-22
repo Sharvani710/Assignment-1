@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Course Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <h1 class="logo">LearnHub</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#details">Course Details</a></li>
+                    <li><a href="#register">Register</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div>
+                <h2>Welcome to LearnHub</h2>
+                <p>Your one-stop destination to learn web development, programming, and design.</p>
+                <a href="#courses" class="btn">Explore Courses</a>
+            </div>
+            <img src="https://via.placeholder.com/400x250" alt="Website Banner">
+        </div>
+    </section>
+
+    <!-- Courses List -->
+    <section id="courses" class="section">
+        <div class="container">
+            <h2>Courses List</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>HTML & CSS Basics</h3>
+                    <p><strong>Course ID:</strong> C101</p>
+                    <p><strong>Instructor:</strong> John David</p>
+                    <p><strong>Price:</strong> ₹999</p>
+                    <p><strong>Rating:</strong> 4.5/5</p>
+                </div>
+
+                <div class="card">
+                    <h3>JavaScript Essentials</h3>
+                    <p><strong>Course ID:</strong> C102</p>
+                    <p><strong>Instructor:</strong> Sarah Lee</p>
+                    <p><strong>Price:</strong> ₹1299</p>
+                    <p><strong>Rating:</strong> 4.7/5</p>
+                </div>
+
+                <div class="card">
+                    <h3>Python for Beginners</h3>
+                    <p><strong>Course ID:</strong> C103</p>
+                    <p><strong>Instructor:</strong> Rahul Sharma</p>
+                    <p><strong>Price:</strong> ₹1499</p>
+                    <p><strong>Rating:</strong> 4.8/5</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Details -->
+    <section id="details" class="section light-bg">
+        <div class="container">
+            <h2>Course Details</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>HTML & CSS Basics</h3>
+                    <p>This course covers HTML elements, CSS styling, layouts, forms, and responsive design.</p>
+                    <p><strong>Instructor:</strong> John David, Frontend Developer</p>
+                    <p><strong>Curriculum:</strong> HTML tags, CSS selectors, box model, flexbox, grid, forms.</p>
+                    <button class="btn">Enroll Now</button>
+                </div>
+
+                <div class="card">
+                    <h3>JavaScript Essentials</h3>
+                    <p>Learn JavaScript fundamentals including variables, loops, functions, DOM, and events.</p>
+                    <p><strong>Instructor:</strong> Sarah Lee, JavaScript Expert</p>
+                    <p><strong>Curriculum:</strong> Syntax, arrays, functions, DOM manipulation, validation.</p>
+                    <button class="btn">Enroll Now</button>
+                </div>
+
+                <div class="card">
+                    <h3>Python for Beginners</h3>
+                    <p>This course introduces Python basics, control statements, functions, lists, and OOP concepts.</p>
+                    <p><strong>Instructor:</strong> Rahul Sharma, Python Trainer</p>
+                    <p><strong>Curriculum:</strong> Variables, conditions, loops, functions, classes.</p>
+                    <button class="btn">Enroll Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration / Login -->
+    <section id="register" class="section">
+        <div class="container">
+            <h2>Register / Login</h2>
+            <form id="registerForm" class="form-box">
+                <input type="text" id="name" placeholder="Enter Name">
+                <input type="email" id="email" placeholder="Enter Email">
+                <input type="password" id="password" placeholder="Enter Password">
+                <input type="password" id="confirmPassword" placeholder="Confirm Password">
+                <button type="submit" class="btn">Submit</button>
+                <p id="message"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section light-bg">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-grid">
+                <div>
+                    <p><strong>Address:</strong> Hyderabad, Telangana, India</p>
+                    <p><strong>Email:</strong> support@learnhub.com</p>
+                    <p><strong>Phone:</strong> +91 9876543210</p>
+                </div>
+                <form class="form-box">
+                    <input type="text" placeholder="Your Name">
+                    <input type="email" placeholder="Your Email">
+                    <textarea placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 LearnHub. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
